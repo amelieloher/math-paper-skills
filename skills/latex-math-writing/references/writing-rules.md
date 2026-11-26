@@ -79,7 +79,7 @@ Source-format checks apply when the selected convention requires them; mathemati
 1. No introduced line begins with `~`; no introduced prose continuation begins with `$`.
 2. `~\eqref` and `~$…$` attachments are correct; no space before `~`.
 3. No macro expanded; no `\[ \]` or `\( \)` introduced; display punctuation `\,.` and `\,,` present.
-4. Short displays sit on one source line; long ones use `align` or `multline` sensibly.
+4. Short displays sit on one source line; long ones use `align` or `multline` sensibly. A relation chain that fits the text width is one row, not one row per step; unrelated formulas are separate displays joined in prose; no single-row `align` keeps a stray `&`.
 5. Revisit the display list once the mathematics is final. For each display ask: should this be prose or inline mathematics; does it fit on one line; is the environment necessary; does every alignment point and line break do real work?
 6. No label, citation, or draft marker lost; no claim strengthened without a source.
 7. For substantive edits, run the manuscript's build, inspect the affected PDF pages, or state which verification was not run.

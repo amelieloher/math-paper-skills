@@ -201,6 +201,10 @@ When a paper discusses a formalisation or companion implementation, state its ac
 ## Typeset displays deliberately
 
 - Keep a display on one line when it fits comfortably.
+- Keep a relation chain such as `A = B \le C \le D` on one line whenever it fits within the text width (leave room for an equation number). Do not give each step its own `align` row. Start a new row only when the line would otherwise overflow, and break there at a relation sign. Decide fit by typesetting the joined line, not by counting source characters.
+- Do not stack unrelated formulas, such as two definitions or two separate estimates, as rows of one `align`. Give each its own display and join them in prose ("and"), or put a short pair on one line separated by `\qquad`.
+- A remark that is really a sentence, for example an `\underbrace` explaining why `0<|V|`, belongs in prose, not in the display.
+- After merging rows, delete the leftover `&` of a single-row `align`, and check that no `\notag` or `\nonumber` now suppresses a labelled equation number.
 - Use `align` for relation-driven chains and `multline` for one long expression paired with a short opposite side.
 - In `aligned` definitions, left-align entries with a leading `&`.
 - Break at the main relation sign or between additive terms, not inside a product, integrand, or tightly coupled factor.
